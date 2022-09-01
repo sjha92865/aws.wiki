@@ -18,3 +18,5 @@ https://dev.to/aws-builders/secure-aws-vpc-using-public-and-private-subnets-4nih
 
 
 * EC2 instances are reachable over the internet even if you have protections such as NACLs or security groups if a public IP address is associated with an instance. To minimize the risk of unauthorized access to your instances, do not allow public IP associations unless absolutely necessary.
+
+* As best practice, all EC2 instances that are not Internet-facing should run within a private subnet, behind a NAT gateway that allows downloading software updates and implementing security patches or accessing other AWS resources like SQS and SNS
