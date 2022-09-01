@@ -13,7 +13,7 @@ flush privileges;
 * https://www.youtube.com/watch?v=yCl8wkdSHA8
 * https://www.cloudzero.com/blog/reduce-nat-gateway-costs
 
-# Docs to add private Network Access Control List (NACL).-->4 private subnet similar to security group.
+###  Docs to add private Network Access Control List (NACL).-->4 private subnet similar to security group.
 https://dev.to/aws-builders/secure-aws-vpc-using-public-and-private-subnets-4nih
 
 
